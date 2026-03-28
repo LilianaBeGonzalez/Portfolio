@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Liliana Belén González — Data Analyst</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;700&family=Fira+Code:wght@400;500&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0;}
+:root{
+  --accent:#1D9E75;--al:#E1F5EE;--am:#9FE1CB;--ad:#0F6E56;
+  --ink:#111110;--mu:#5F5E5A;--fa:#888780;
+  --su:#FFFFFF;--ra:#F1EFE8;--bo:rgba(0,0,0,0.12);
+}
+@media(prefers-color-scheme:dark){
+  :root{
+    --ink:#F1EFE8;--mu:#B4B2A9;--fa:#5F5E5A;
+    --su:#1a1a18;--ra:#242422;--bo:rgba(255,255,255,0.1);
+  }
+}
+html{scroll-behavior:smooth;}
+body{font-family:'Space Grotesk',sans-serif;background:#F8F7F2;min-height:100vh;padding:2rem 1rem 5rem;}
+@media(prefers-color-scheme:dark){body{background:#111110;}}
+.pf{max-width:880px;margin:0 auto;}
+
+/* ─── HERO ─── */
+.hero{background:var(--su);border:0.5px solid var(--bo);border-radius:20px;padding:2.5rem;margin-bottom:1.5rem;}
+.hero-inner{display:grid;grid-template-columns:1fr auto;gap:2rem;align-items:start;margin-bottom:1.75rem;}
+.pill-row{display:flex;gap:7px;flex-wrap:wrap;margin-bottom:.9rem;}
+.pill{display:inline-flex;align-items:center;gap:5px;border-radius:100px;padding:4px 13px;font-size:11px;font-weight:500;font-family:'Fira Code',monospace;letter-spacing:.03em;}
+.pill.green{background:var(--al);border:0.5px solid var(--am);color:var(--ad);}
+.pill.gray{background:var(--ra);border:0.5px solid var(--bo);color:var(--fa);}
+.dot{width:5px;height:5px;border-radius:50%;background:var(--accent);display:inline-block;}
+h1{font-size:clamp(30px,5vw,52px);font-weight:700;line-height:1.05;letter-spacing:-.03em;color:var(--ink);margin-bottom:.7rem;}
+h1 em{font-style:normal;color:transparent;-webkit-text-stroke:1.5px var(--accent);}
+.hero-sub{font-size:15px;line-height:1.75;color:var(--mu);max-width:520px;}
+.ava-col{display:flex;flex-direction:column;align-items:center;gap:10px;flex-shrink:0;}
+.ava{width:90px;height:90px;border-radius:50%;background:var(--al);border:1.5px solid var(--am);display:flex;align-items:center;justify-content:center;font-size:26px;font-weight:700;color:var(--ad);position:relative;}
+.ava::after{content:'';position:absolute;inset:-7px;border-radius:50%;border:0.5px dashed var(--am);animation:sp 20s linear infinite;}
+@keyframes sp{to{transform:rotate(360deg);}}
+.avail{font-size:10px;color:var(--ad);background:var(--al);border:0.5px solid var(--am);border-radius:100px;padding:4px 10px;font-family:'Fira Code',monospace;white-space:nowrap;}
+.stats{display:flex;border-top:0.5px solid var(--bo);padding-top:1.5rem;}
+.stat{flex:1;text-align:center;border-right:0.5px solid var(--bo);padding:0 1rem;}
+.stat:last-child{border-right:none;}
+.stat-n{font-size:22px;font-weight:700;color:var(--ink);letter-spacing:-.02em;display:block;}
+.stat-l{font-size:10px;color:var(--fa);text-transform:uppercase;letter-spacing:.08em;margin-top:3px;}
+
+/* ─── TOOLS ─── */
+.tools{display:flex;gap:7px;flex-wrap:wrap;padding:1rem 1.25rem;background:var(--ra);border-radius:14px;margin-bottom:1.5rem;border:0.5px solid var(--bo);align-items:center;}
+.tl{font-size:10px;color:var(--fa);text-transform:uppercase;letter-spacing:.1em;font-weight:500;flex-shrink:0;margin-right:4px;}
+.chip{font-family:'Fira Code',monospace;font-size:11px;padding:4px 11px;border-radius:6px;background:var(--su);border:0.5px solid var(--bo);color:var(--mu);}
+.chip.hi{background:var(--al);color:var(--ad);border-color:var(--am);}
+
+/* ─── SECTION ─── */
+.sh{display:flex;align-items:baseline;gap:10px;margin-bottom:1.2rem;margin-top:2.5rem;}
+.sn{font-family:'Fira Code',monospace;font-size:11px;color:var(--accent);font-weight:500;}
+.stit{font-size:12px;font-weight:500;text-transform:uppercase;letter-spacing:.1em;color:var(--fa);}
+.sl{flex:1;height:0.5px;background:var(--bo);}
+
+/* ─── ABOUT ─── */
+.ab{background:var(--su);border:0.5px solid var(--bo);border-radius:14px;padding:1.75rem;display:grid;grid-template-columns:1fr 1fr;gap:1.75rem;}
+.ab-txt{font-size:14px;line-height:1.85;color:var(--mu);}
+.ab-txt strong{color:var(--ink);font-weight:500;}
+.vals{display:flex;flex-direction:column;gap:9px;}
+.val{display:flex;align-items:flex-start;gap:10px;padding:10px 12px;border-radius:10px;border:0.5px solid var(--bo);background:var(--ra);}
+.vi{width:28px;height:28px;border-radius:7px;background:var(--al);display:flex;align-items:center;justify-content:center;font-size:13px;flex-shrink:0;}
+.vt{font-size:12px;color:var(--mu);line-height:1.55;}
+.vt strong{color:var(--ink);font-size:13px;font-weight:500;display:block;margin-bottom:2px;}
+
+/* ─── FORMACIÓN ─── */
+.edu{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:13px;}
+.ec{background:var(--su);border:0.5px solid var(--bo);border-radius:14px;padding:1.2rem;}
+.ec-ico{font-size:20px;margin-bottom:10px;}
+.ec h4{font-size:13px;font-weight:500;color:var(--ink);margin-bottom:3px;}
+.ec .ei{font-size:11px;color:var(--accent);font-weight:500;margin-bottom:7px;}
+.ec p{font-size:12px;color:var(--mu);line-height:1.6;}
+.etags{display:flex;flex-wrap:wrap;gap:4px;margin-top:9px;}
+.et{font-family:'Fira Code',monospace;font-size:10px;padding:2px 7px;border-radius:4px;background:var(--ra);color:var(--fa);border:0.5px solid var(--bo);}
+
+/* ─── PROYECTOS ─── */
+.pg{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:14px;}
+.pc{border:0.5px solid var(--bo);border-radius:16px;padding:1.35rem;background:var(--su);display:flex;flex-direction:column;gap:10px;transition:border-color .15s;}
+.pc:hover{border-color:var(--accent);}
+.pc.top{border-color:var(--am);}
+.pt{display:flex;align-items:center;justify-content:space-between;}
+.pn{font-family:'Fira Code',monospace;font-size:11px;color:var(--accent);font-weight:500;}
+.plbl{font-size:10px;background:var(--al);color:var(--ad);border:0.5px solid var(--am);border-radius:100px;padding:2px 10px;font-weight:500;font-family:'Fira Code',monospace;}
+.pc h3{font-size:14px;font-weight:500;color:var(--ink);line-height:1.3;}
+.pc p{font-size:12px;color:var(--mu);line-height:1.7;flex:1;}
+.impact{background:var(--al);border:0.5px solid var(--am);border-radius:8px;padding:8px 11px;font-size:12px;color:var(--ad);font-weight:500;}
+.psk{display:flex;flex-wrap:wrap;gap:5px;padding-top:9px;border-top:0.5px solid var(--bo);}
+.sk{font-family:'Fira Code',monospace;font-size:10px;background:var(--al);color:var(--ad);border:0.5px solid var(--am);border-radius:4px;padding:2px 8px;font-weight:500;}
+.plr{display:flex;gap:12px;}
+.pl{font-size:11px;font-weight:500;color:var(--accent);font-family:'Fira Code',monospace;text-decoration:none;}
+.pl:hover{text-decoration:underline;}
+
+/* ─── CONTACT ─── */
+.cw{background:var(--ra);border:0.5px solid var(--bo);border-radius:16px;padding:1.75rem;}
+.cg{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;margin-bottom:1.1rem;}
+.ct{display:flex;align-items:center;gap:12px;background:var(--su);border:0.5px solid var(--bo);border-radius:10px;padding:11px 14px;text-decoration:none;transition:border-color .15s;}
+.ct:hover{border-color:var(--accent);}
+.ci{width:34px;height:34px;border-radius:8px;background:var(--al);display:flex;align-items:center;justify-content:center;font-family:'Fira Code',monospace;font-size:12px;color:var(--ad);font-weight:700;flex-shrink:0;}
+.cl{font-size:10px;color:var(--fa);text-transform:uppercase;letter-spacing:.07em;font-weight:500;}
+.cv-val{font-size:12px;color:var(--ink);font-weight:500;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;max-width:150px;}
+.cn{font-size:11px;color:var(--fa);text-align:center;font-family:'Fira Code',monospace;border-top:0.5px solid var(--bo);padding-top:1rem;}
+
+.footer{text-align:center;margin-top:3rem;font-size:11px;color:var(--fa);font-family:'Fira Code',monospace;}
+
+@media(max-width:600px){
+  .hero-inner{grid-template-columns:1fr;}
+  .ava-col{flex-direction:row;justify-content:flex-start;}
+  .ab{grid-template-columns:1fr;}
+  .stat{padding:0 .4rem;}
+  body{padding:1rem .75rem 4rem;}
+}
+</style>
+</head>
+<body>
+<div class="pf">
+
+  <!-- HERO -->
+  <div class="hero">
+    <div class="hero-inner">
+      <div>
+        <div class="pill-row">
+          <span class="pill green"><span class="dot"></span> open to work</span>
+          <span class="pill gray">Data Analyst</span>
+          <span class="pill gray">Buenos Aires, ARG</span>
+        </div>
+        <h1>Liliana Belén<br><em>González</em></h1>
+        <p class="hero-sub">Lic. en Sistemas (UADE) · proyectos reales con Python, SQL, Power BI y Tableau. Foco en ventas y retail. Analizo datos y construyo dashboards que ayudan a tomar mejores decisiones.</p>
+      </div>
+      <div class="ava-col">
+        <div class="ava">LG</div>
+        <span class="avail">&#x25CF; disponible</span>
+      </div>
+    </div>
+    <div class="stats">
+      <div class="stat"><span class="stat-n">3</span><span class="stat-l">proyectos</span></div>
+      <div class="stat"><span class="stat-n">5+</span><span class="stat-l">herramientas</span></div>
+      <div class="stat"><span class="stat-n">Lic.</span><span class="stat-l">Sistemas UADE</span></div>
+      <div class="stat"><span class="stat-n">ARG</span><span class="stat-l">Buenos Aires</span></div>
+    </div>
+  </div>
+
+  <!-- TOOLS -->
+  <div class="tools">
+    <span class="tl">stack</span>
+    <span class="chip hi">Python</span>
+    <span class="chip hi">SQL</span>
+    <span class="chip hi">Power BI</span>
+    <span class="chip hi">Tableau</span>
+    <span class="chip hi">Excel avanzado</span>
+    <span class="chip">pandas</span>
+    <span class="chip">matplotlib</span>
+    <span class="chip">Power Query</span>
+    <span class="chip">PostgreSQL</span>
+    <span class="chip">Git</span>
+  </div>
+
+  <!-- ABOUT -->
+  <div class="sh"><span class="sn">01</span><span class="stit">Acerca de mí</span><span class="sl"></span></div>
+  <div class="ab">
+    <p class="ab-txt">
+      Soy Liliana, analista de datos con formación en <strong>Licenciatura en Sistemas (UADE)</strong> y proyectos aplicados en ventas y retail. Me apasiona encontrar patrones en los datos que permitan tomar decisiones más inteligentes y rápidas.<br><br>
+      Mi valor diferencial está en combinar la <strong>solidez técnica de Sistemas</strong> con una mirada de negocio real: no solo ejecuto análisis, entiendo qué preguntas importan y sé comunicar los resultados de forma clara a cualquier audiencia.
+    </p>
+    <div class="vals">
+      <div class="val">
+        <div class="vi">&#128269;</div>
+        <div class="vt"><strong>Análisis orientado al negocio</strong>Primero entiendo el problema, después escribo código.</div>
+      </div>
+      <div class="val">
+        <div class="vi">&#128200;</div>
+        <div class="vt"><strong>Dashboards que se usan</strong>Diseño vistas claras para perfiles no técnicos.</div>
+      </div>
+      <div class="val">
+        <div class="vi">&#9889;</div>
+        <div class="vt"><strong>Automatización con Python</strong>Transformo procesos manuales en scripts reproducibles.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- FORMACIÓN -->
+  <div class="sh"><span class="sn">02</span><span class="stit">Formación</span><span class="sl"></span></div>
+  <div class="edu">
+    <div class="ec">
+      <div class="ec-ico">&#127979;</div>
+      <h4>Lic. en Sistemas de Información</h4>
+      <div class="ei">UADE · 2009 – 2014</div>
+      <p>Formación sólida en bases de datos, programación, estadística y sistemas de información orientados a la gestión y análisis de datos empresariales.</p>
+      <div class="etags"><span class="et">Bases de datos</span><span class="et">Programación</span><span class="et">Estadística</span></div>
+    </div>
+    <div class="ec">
+      <div class="ec-ico">&#127891;</div>
+      <h4>Data Analysis con Python</h4>
+      <div class="ei">Coursera / freeCodeCamp · 2023</div>
+      <p>pandas, numpy, matplotlib. Limpieza de datos, análisis exploratorio y visualización sobre datasets reales de negocio.</p>
+      <div class="etags"><span class="et">Python</span><span class="et">pandas</span><span class="et">EDA</span></div>
+    </div>
+    <div class="ec">
+      <div class="ec-ico">&#128202;</div>
+      <h4>Business Intelligence & Visualización</h4>
+      <div class="ei">Udemy · 2023</div>
+      <p>Power BI, Tableau y Power Query. Diseño de dashboards, modelado dimensional y storytelling con datos para perfiles de negocio.</p>
+      <div class="etags"><span class="et">Power BI</span><span class="et">Tableau</span><span class="et">Power Query</span></div>
+    </div>
+  </div>
+
+  <!-- PROYECTOS -->
+  <div class="sh"><span class="sn">03</span><span class="stit">Proyectos</span><span class="sl"></span></div>
+  <div class="pg">
+
+    <div class="pc top">
+      <div class="pt"><span class="pn">P-01</span><span class="plbl">Python + Power BI</span></div>
+      <h3>Análisis de ventas retail — e-commerce</h3>
+      <p>Dataset de 500K+ transacciones (Kaggle). EDA completo con Python y pandas: limpieza, outliers, segmentación por producto y región. Dashboard en Power BI con KPIs de ingresos, estacionalidad y ticket promedio.</p>
+      <div class="impact">&#128200; Identificó los 3 productos con mayor caída de margen en Q3</div>
+      <div class="psk">
+        <span class="sk">Python</span><span class="sk">pandas</span><span class="sk">Power BI</span><span class="sk">SQL</span>
+      </div>
+      <div class="plr">
+        <a href="https://github.com/LilianaBeGonzalez" class="pl" target="_blank">&#8599; Ver proyecto</a>
+        <a href="https://github.com/LilianaBeGonzalez" class="pl" target="_blank">&#128196; GitHub</a>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pt"><span class="pn">P-02</span><span class="plbl">SQL + Tableau</span></div>
+      <h3>Dashboard de stock y rotación de inventario</h3>
+      <p>Modelado relacional en PostgreSQL para base de datos de retail. Queries de rotación, quiebre de stock y días de cobertura. Visualización interactiva en Tableau con filtros por categoría y sucursal.</p>
+      <div class="impact">&#9889; Vista unificada de 8 métricas de inventario en tiempo real</div>
+      <div class="psk">
+        <span class="sk">SQL</span><span class="sk">PostgreSQL</span><span class="sk">Tableau</span>
+      </div>
+      <div class="plr">
+        <a href="https://github.com/LilianaBeGonzalez" class="pl" target="_blank">&#8599; Ver proyecto</a>
+        <a href="https://github.com/LilianaBeGonzalez" class="pl" target="_blank">&#128196; GitHub</a>
+      </div>
+    </div>
+
+    <div class="pc">
+      <div class="pt"><span class="pn">P-03</span><span class="plbl">Excel + Python</span></div>
+      <h3>Automatización de reporte financiero mensual</h3>
+      <p>Script Python que consolida extractos de múltiples meses, categoriza transacciones automáticamente y genera un informe Excel formateado con openpyxl. Proyecto de uso real con impacto inmediato.</p>
+      <div class="impact">&#128197; De 90 minutos manuales por mes a menos de 2 minutos</div>
+      <div class="psk">
+        <span class="sk">Python</span><span class="sk">openpyxl</span><span class="sk">Excel</span><span class="sk">pandas</span>
+      </div>
+      <div class="plr">
+        <a href="https://github.com/LilianaBeGonzalez" class="pl" target="_blank">&#8599; Ver proyecto</a>
+        <a href="https://github.com/LilianaBeGonzalez" class="pl" target="_blank">&#128196; GitHub</a>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CONTACTO -->
+  <div class="sh"><span class="sn">04</span><span class="stit">Contacto</span><span class="sl"></span></div>
+  <div class="cw">
+    <div class="cg">
+      <a href="mailto:liliana.belen.gonzalez@gmail.com" class="ct">
+        <div class="ci">@</div>
+        <div><div class="cl">Email</div><div class="cv-val">liliana.belen.gonzalez@gmail.com</div></div>
+      </a>
+      <a href="https://www.linkedin.com/in/liliana-b-gonzalez" class="ct" target="_blank">
+        <div class="ci">in</div>
+        <div><div class="cl">LinkedIn</div><div class="cv-val">/in/liliana-b-gonzalez</div></div>
+      </a>
+      <a href="https://github.com/LilianaBeGonzalez" class="ct" target="_blank">
+        <div class="ci">GH</div>
+        <div><div class="cl">GitHub</div><div class="cv-val">LilianaBeGonzalez</div></div>
+      </a>
+      <a href="#" class="ct">
+        <div class="ci">CV</div>
+        <div><div class="cl">Currículum</div><div class="cv-val">Descargar PDF</div></div>
+      </a>
+    </div>
+    <div class="cn">&#x25CF; Disponible para prácticas profesionales, roles junior y proyectos freelance</div>
+  </div>
+
+  <div class="footer">liliana belén gonzález · data analyst · buenos aires · 2025</div>
+
+</div>
+</body>
+</html>
